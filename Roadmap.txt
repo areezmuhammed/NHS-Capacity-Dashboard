@@ -1,7 +1,7 @@
 | Phase                                                   | Goal |
 | ------------------------------------------------------- | ---- |
-| **1. Project Setup** ✅ *(you're here)*                  |      |
-| **2. Basic Flask App (Hello World)**                    |      |
+| 1. Project Setup                                        |      |
+| 2. Basic Flask App (Hello World)**                      |      |
 | 3. Add NHS dataset (CSV or API) and load it into pandas |      |
 | 4. Create simple dashboard route + render NHS stats     |      |
 | 5. Add time series charts with Plotly                   |      |

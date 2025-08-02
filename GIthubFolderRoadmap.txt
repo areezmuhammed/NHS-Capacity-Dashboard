@@ -1,0 +1,29 @@
+nhs-capacity-dashboard/
+│
+├── app/                        # Core Flask app
+│   ├── _init_.py            # App factory
+│   ├── routes.py              # Flask routes/views
+│   ├── forecast.py            # Forecasting logic (Prophet, ARIMA)
+│   ├── data_pipeline.py       # ETL logic for NHS data
+│   ├── static/                # Static assets (CSS, JS, logos)
+│   └── templates/             # HTML templates (Jinja2)
+│       └── base.html
+│       └── dashboard.html
+│
+├── datasets/                  # Raw & cleaned data
+│   ├── raw/
+│   └── cleaned/
+│
+├── notebooks/                 # Jupyter notebooks (EDA, model dev)
+│   └── eda.ipynb
+│   └── model_dev.ipynb
+│
+├── tests/                     # Optional: unit tests
+│   └── test_forecast.py
+│
+├── .gitignore                 # Ignore unnecessary files
+├── requirements.txt           # Python dependencies
+├── README.md                  # Project overview
+├── run.py                     # Entry point for Flask
+├── config.py                  # App configs (if needed)
+└── Procfile                   # For deployment (e.g., on Render)

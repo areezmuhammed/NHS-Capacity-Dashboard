@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>NHS Capacity Dashboard</title>
+</head>
+<body>
+    <h1>🏥 NHS Capacity Dashboard</h1>
+    <p>Total NHS Trusts in dataset: <strong>{{ trust_count }}</strong></p>
+    <p>Latest data snapshot: <strong>{{ latest_date }}</strong></p>
+    <p>Average Occupancy Rate: <strong>{{ avg_occupancy_rate }}</strong></p>
+
+    <h2>📊 Occupied Beds Over Time</h2>
+    <div>{{ chart_html|safe }}</div>
+
+
+</body>
+</html>
+<h2>🔮 60 Forecast of Occupied Beds</h2>
+<div>{{ forecast_html|safe }}</div>
